@@ -17,7 +17,7 @@ jobs:
 
       - name: Find and extract Piommi project
         run: |
-          ZIP=$(find . -maxdepth 1 -iname 'PiommiKasir-Android-perbaikan*.zip' -print -quit)
+          ZIP=$(find . -maxdepth 1 -iname 'PiommiKasir-Android-admin-smartpricing-scan.zip' -print -quit)
           if [ -z "$ZIP" ]; then
             echo "File ZIP Piommi tidak ditemukan"
             exit 1
